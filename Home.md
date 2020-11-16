@@ -1,11 +1,15 @@
 # 🎯 Map SDK를 활용한 POI Clustering Interaction Dev
 
 ## 👨‍💻 참여자
-`S001` : 강민석 [@kati-kms](https://github.com/kati-kms)  
-`S009` : 김석호 [@SeokBA](https://github.com/SeokBA)  
-`S018` : 박재현 [@wogus3602](https://github.com/wogus3602)  
-`S057` : 조정래 [@chojl1125](https://github.com/chojl1125)  
-`S063` : 현기엽 [@KYHyeon](https://github.com/KYHyeon)  
+|  🍎 iOS  |  🍎 iOS  |  🍎 iOS  |  🍎 iOS  |  🍎 iOS  |
+| :------------: | :------------: | :------------: | :------------: | :------------: |
+|  `S001` : 강민석 [@kati-kms](https://github.com/kati-kms)    |  `S009` : 김석호 [@SeokBA](https://github.com/SeokBA)   |  `S018` : 박재현 [@wogus3602](https://github.com/wogus3602)  |  `S057` : 조정래 [@chojl1125](https://github.com/chojl1125)    |  `S063` : 현기엽 [@KYHyeon](https://github.com/KYHyeon)  |
+
+
+ 
+  
+
+  
 
 ## 기획서
 - [iOS]()
@@ -17,6 +21,8 @@
 - [Commit Message]()
 
 ## 📅 회의록 목록
+- 매일 아침 15분간 <b>데일리 스크럼시간</b>을 갖습니다.  
+- 데일리 스크럼을 통해서 현재 상태를 서로 공유하고 보완할 방법을 찾습니다.
 
 ## 11월
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
