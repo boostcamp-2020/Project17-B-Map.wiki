@@ -77,4 +77,11 @@
 </details>
 
 ## TroubleShooting
- - [TroubleShooting]()
+ <details>
+  <summary><b>트러블슈팅</b></summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="">TroubleShooting-1</a> </li>
+    </ul>
+  </div>
+</details>
