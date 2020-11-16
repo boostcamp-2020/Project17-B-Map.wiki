@@ -6,7 +6,7 @@
 ## 😀이것만은 지켜요🤝
 [Ground Rules](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Ground-Rule)  
 [Branch Strategy]()  
-[Commit Message]()
+[Commit Message](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Commit-Message)  
 [Code Convention]()
 
 ## 데일리 스크럼
