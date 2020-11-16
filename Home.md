@@ -1,11 +1,11 @@
 # 🎯 Map SDK를 활용한 POI Clustering Interaction Dev
 
 ## 👨‍💻 참여자
-`S001` : 강민석<br>
-`S009` : 김석호<br>
-`S018` : 박재현<br>
-`S057` : 조정래<br>
-`S063` : 현기엽
+`S001` : 강민석 [@kati-kms](https://github.com/kati-kms)  
+`S009` : 김석호 [@SeokBA](https://github.com/SeokBA)  
+`S018` : 박재현 [@wogus3602](https://github.com/wogus3602)  
+`S057` : 조정래 [@chojl1125](https://github.com/chojl1125)  
+`S063` : 현기엽 [@KYHyeon](https://github.com/KYHyeon)  
 
 ## 계획서
 - [iOS]()
