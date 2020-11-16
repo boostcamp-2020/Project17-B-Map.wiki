@@ -1,0 +1,79 @@
+# Map SDK를 활용한 POI Clustering Interaction Dev
+
+## 기획서 
+<a href="">🍎 iOS</a>
+
+## 😀이것만은 지켜요🤝
+[Ground Rules](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Ground-Rule)  
+[Branch Strategy]()  
+[Commit Message]()
+[Code Convention]()
+
+## 데일리 스크럼
+<details>
+  <summary><b>Week 1</b></summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="">day01</a> </li>
+      <li> <a href="">day02</a> </li>
+      <li> <a href="">day03</a> </li>
+      <li> <a href="">day04</a> </li>
+      <li> <a href="">day05</a> </li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary><b>Week 2</b></summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="">day06</a> </li>
+      <li> <a href="">day07</a> </li>
+      <li> <a href="">day08</a> </li>
+      <li> <a href="">day09</a> </li>
+      <li> <a href="">day10</a> </li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary><b>Week 3</b></summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="">day11</a> </li>
+      <li> <a href="">day12</a> </li>
+      <li> <a href="">day13</a> </li>
+      <li> <a href="">day14</a> </li>
+      <li> <a href="">day15</a> </li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary><b>Week 4</b></summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="">day16</a> </li>
+      <li> <a href="">day17</a> </li>
+      <li> <a href="">day18</a> </li>
+      <li> <a href="">day19</a> </li>
+      <li> <a href="">day20</a> </li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary><b>Week 5</b></summary>
+  <div markdown="1">
+    <ul>
+      <li> <a href="">day21</a> </li>
+      <li> <a href="">day22</a> </li>
+      <li> <a href="">day23</a> </li>
+      <li> <a href="">day24</a> </li>
+      <li> <a href="">day25</a> </li>
+    </ul>
+  </div>
+</details>
+
+## TroubleShooting
+ - <a href="">TroubleShooting</a> </li>     
