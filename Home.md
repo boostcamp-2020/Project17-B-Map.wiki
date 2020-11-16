@@ -9,10 +9,12 @@
 
 ## 계획서
 - [iOS]()
-- [코딩 컨벤션]()
 
 ## Rules
-- [그라운드 룰](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Ground-Rule)
+- [Ground Rules](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Ground-Rule)
+- [Code Convention]()
+- [Branch Strategy]()
+- [Commit Message]()
 
 ## 📅 회의록 목록
 
