@@ -7,7 +7,7 @@
 `S057` : 조정래 [@chojl1125](https://github.com/chojl1125)  
 `S063` : 현기엽 [@KYHyeon](https://github.com/KYHyeon)  
 
-## 계획서
+## 기획서
 - [iOS]()
 
 ## Rules
