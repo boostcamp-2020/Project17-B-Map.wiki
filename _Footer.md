@@ -1,5 +1,5 @@
  ### Map SDK를 활용한 POI Clustering Interaction Dev
 
 [](https://avatars2.githubusercontent.com/u/23518265?s=400&u=6c665122d3ce7ab26433218d845c9f0170157d0f&v=4)
-### 👨‍💻BoostCamp 2020 &emsp; [<img src="https://camo.githubusercontent.com/11406e7ae7d4716fcc586cddf450451576d71bef/68747470733a2f2f696d6167652e666c617469636f6e2e636f6d2f69636f6e732f7376672f32352f32353233312e737667" width="20">](https://github.com/boostcamp-2020/Project17-B-Map) 
+### 👨‍💻 BoostCamp 2020 &emsp; [<img src="https://camo.githubusercontent.com/11406e7ae7d4716fcc586cddf450451576d71bef/68747470733a2f2f696d6167652e666c617469636f6e2e636f6d2f69636f6e732f7376672f32352f32353233312e737667" width="20">](https://github.com/boostcamp-2020/Project17-B-Map) 
 
