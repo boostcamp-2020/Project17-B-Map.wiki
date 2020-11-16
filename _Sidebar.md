@@ -15,7 +15,7 @@
   <summary><b>Week 1</b></summary>
   <div markdown="1">
     <ul>
-      <li> <a href="">day01</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-16%5D%ED%9A%8C%EC%9D%98%EB%A1%9D">day01</a> </li>
       <li> <a href="">day02</a> </li>
       <li> <a href="">day03</a> </li>
       <li> <a href="">day04</a> </li>
