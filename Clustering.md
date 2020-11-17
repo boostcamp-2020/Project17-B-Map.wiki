@@ -1,3 +1,5 @@
+11월 17일 CoreData 학습
+
 K-Means Clustering
 
 장점:
