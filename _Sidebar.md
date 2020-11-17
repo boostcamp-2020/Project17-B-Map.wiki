@@ -2,7 +2,7 @@
 [HOME](https://github.com/boostcamp-2020/Project17-B-Map/wiki)
 
 ## 기획서 
-<a href="">🍎 iOS</a>
+[🍎 iOS](https://github.com/boostcamp-2020/Project17-B-Map/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ## 😀이것만은 지켜요🤝
 [Ground Rules](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Ground-Rule)  
