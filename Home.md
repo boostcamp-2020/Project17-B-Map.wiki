@@ -21,7 +21,7 @@
 ## 11월
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |-|-|-|-|-|-|-|
-|    | [16](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-16%5D%ED%9A%8C%EC%9D%98%EB%A1%9D) | [17]() | [18]() | [19]() | [20]() | 21 |
+|    | [16](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-16%5D%ED%9A%8C%EC%9D%98%EB%A1%9D) | [17](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-17%5D%ED%9A%8C%EC%9D%98%EB%A1%9D) | [18]() | [19]() | [20]() | 21 |
 | 22 | [23]() | [24]() | [25]() | [26]() | [27]() | 28 |
 | 29 | [30]() |
 
