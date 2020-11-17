@@ -1,5 +1,7 @@
 ## 11월 17일 CoreData 학습
 
+
+
 K-Means Clustering
 
 장점:
@@ -48,4 +50,5 @@ K-Means나 GMM과 다르게 높은 계산량을 갖는다. O(n^3)
 
 대량의 좌표 데이터를 메모리 안에 압축해 저장하기 위해 사용하는 여러 기법 중 쿼드 트리(quad tree)란 것이 있습니다.
 
-[https://medium.com/@waleoyediran/spatial-indexing-with-quadtrees-b998ae49336](https://medium.com/@waleoyediran/spatial-indexing-with-quadtrees-b998ae49336)
+https://medium.com/@waleoyediran/spatial-indexing-with-quadtrees-b998ae49336  
+https://www.geeksforgeeks.org/quad-tree/?ref=lbp
