@@ -85,3 +85,6 @@
     </ul>
   </div>
 </details>
+
+## 학습
+[CoreData](https://github.com/boostcamp-2020/Project17-B-Map/wiki/CoreData-%ED%95%99%EC%8A%B5)
