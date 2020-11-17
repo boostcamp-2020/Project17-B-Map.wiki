@@ -8,7 +8,7 @@
 [Ground Rules](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Ground-Rule)  
 [Branch Strategy](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Branch-Strategy)  
 [Commit Message](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Commit-Message)  
-[Code Convention]()
+[Code Convention](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Code-Convention)
 
 ## 데일리 스크럼
 <details>
