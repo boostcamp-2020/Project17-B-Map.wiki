@@ -12,7 +12,7 @@
 - [Ground Rules](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Ground-Rule)
 - [Code Convention]()
 - [Branch Strategy]()
-- [Commit Message]()
+- [Commit Message](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Commit-Message)
 
 ## 📅 회의록 목록
 - 매일 아침 15분간 <b>데일리 스크럼시간</b>을 갖습니다.  
