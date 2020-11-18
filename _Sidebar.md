@@ -28,11 +28,11 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
-      <li> <a href="">day06</a> </li>
-      <li> <a href="">day07</a> </li>
-      <li> <a href="">day08</a> </li>
-      <li> <a href="">day09</a> </li>
-      <li> <a href="">day10</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-23%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">day06</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-24%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">day07</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-25%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">day08</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-26%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">day09</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-27%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">day10</a> </li>
     </ul>
   </div>
 </details>
