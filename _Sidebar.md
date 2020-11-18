@@ -42,10 +42,10 @@
   <div markdown="1">
     <ul>
       <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-30%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day11</a> </li>
-      <li> <a href="">day12</a> </li>
-      <li> <a href="">day13</a> </li>
-      <li> <a href="">day14</a> </li>
-      <li> <a href="">day15</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-1%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day12</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-2%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day13</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-3%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day14</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-4%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day15</a> </li>
     </ul>
   </div>
 </details>
