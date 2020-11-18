@@ -13,5 +13,3 @@ func scene(_ scene: UIScene,
         guard let _ = (scene as? UIWindowScene) else { return }
     }
 ```
-- self는 에러 뜰때만 붙인다.
-
