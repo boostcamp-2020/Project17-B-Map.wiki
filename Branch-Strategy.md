@@ -1,8 +1,8 @@
 - Git-Flow 전략
-    * master : 최종 버전 브랜치
-    * hotfix : master에서 버그를 수정 하는 브랜치
-    * develop : 큰(화면) 단위 브랜치
-    * feature : 기능 단위 브랜치
+    * master : 데모를 하기 위한 product로 출시될 수 있는 브랜치
+    * hotfix : 현재 master 버전에서 발생한 버그를 수정 하는 브랜치
+    * develop : 다음 버전의 master를 개발하는 브랜치
+    * feature : 기능을 개발하는 브랜치(feature/(기능이름))
 
 - 모든 팀원들이 코드리뷰 남기기
 - 마지막 리뷰어가 merge하기
