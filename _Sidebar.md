@@ -6,7 +6,7 @@
   <summary><b>🍎 iOS</b></summary>
   <div markdown="1">
     <ul>
-      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C">기획서_v1</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C_v1">기획서_v1</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C_v2">기획서_v2</a> </li>
     </ul>
   </div>
