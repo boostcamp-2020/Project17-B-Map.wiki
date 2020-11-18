@@ -97,4 +97,4 @@
 ## 학습
 - [CoreData](https://github.com/boostcamp-2020/Project17-B-Map/wiki/CoreData-%ED%95%99%EC%8A%B5)  
 - [Clustering](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Clustering)
-- [QuadTree(x)](https://github.com/boostcamp-2020/Project17-B-Map/wiki/QuadTree(x))
+- [~~QuadTree~~](https://github.com/boostcamp-2020/Project17-B-Map/wiki/QuadTree(x))
