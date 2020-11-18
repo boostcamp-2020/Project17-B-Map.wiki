@@ -23,8 +23,8 @@
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |-|-|-|-|-|-|-|
 |    | [16](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-16%5D%ED%9A%8C%EC%9D%98%EB%A1%9D) | [17](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-17%5D%ED%9A%8C%EC%9D%98%EB%A1%9D) | [18](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-18%5D%ED%9A%8C%EC%9D%98%EB%A1%9D) | [19](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-19%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [20](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-20%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 21 |
-| 22 | [23]() | [24]() | [25]() | [26]() | [27]() | 28 |
-| 29 | [30]() |
+| 22 | [23](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-23%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [24](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-24%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [25](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-25%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [26](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-26%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [27](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-27%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 28 |
+| 29 | [30](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-30%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D) |
 
 ## 12월
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
