@@ -5,10 +5,10 @@
 [🍎 iOS](https://github.com/boostcamp-2020/Project17-B-Map/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ## 😀이것만은 지켜요🤝
-[Ground Rules](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Ground-Rule)  
+[Ground Rules](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Ground-Rule) 
+[Code Convention](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Code-Convention) 
 [Branch Strategy](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Branch-Strategy)  
 [Commit Message](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Commit-Message)  
-[Code Convention](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Code-Convention)
 
 ## 데일리 스크럼
 <details>
