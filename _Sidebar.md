@@ -1,5 +1,6 @@
 # Map SDK를 활용한 POI Clustering Interaction Dev
 [HOME](https://github.com/boostcamp-2020/Project17-B-Map/wiki)
+[Thinking]()
 
 ## 기획서 
 <details>
@@ -11,6 +12,7 @@
     </ul>
   </div>
 </details>
+
 
 ## 😀이것만은 지켜요🤝
 [Ground Rules](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Ground-Rule)  
