@@ -72,7 +72,7 @@ func deleteAll<T: NSManagedObject>(request: NSFetchRequest<T>) {
 }
 ```
 
-
+* [NSPredicate CheetSheet](https://academy.realm.io/posts/nspredicate-cheatsheet/)
 
 
 
