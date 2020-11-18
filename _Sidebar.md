@@ -1,6 +1,6 @@
 # Map SDK를 활용한 POI Clustering Interaction Dev
-[HOME](https://github.com/boostcamp-2020/Project17-B-Map/wiki)
-[Thinking]()
+[HOME](https://github.com/boostcamp-2020/Project17-B-Map/wiki)  
+[Thinking](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Thinking)
 
 ## 기획서 
 <details>
