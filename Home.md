@@ -7,7 +7,7 @@
 |  **[S001] 강민석** <br>[@kati-kms](https://github.com/kati-kms)   |  **[S009] 김석호** <br>[@SeokBA](https://github.com/seokBA)   |  **[S018] 박재현** <br>[@wogus3602](https://github.com/wogus3602)     |  **[S057] 조정래** <br>[@chojl1125](https://github.com/chojl1125)     |  **[S063] 현기엽** <br>[@KYHyeon](https://github.com/KYHyeon)     |
 
 ## 📈기획서
-- [iOS](https://github.com/boostcamp-2020/Project17-B-Map/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- [iOS](https://github.com/boostcamp-2020/Project17-B-Map/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C_v2)
 
 ## 📮 Rules
 - [Ground Rules](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Ground-Rule)
