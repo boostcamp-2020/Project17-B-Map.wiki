@@ -92,7 +92,7 @@
   <summary><b>트러블슈팅</b></summary>
   <div markdown="1">
     <ul>
-      <li> <a href="">TroubleShooting-1</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/TroubleShooting">TroubleShooting-1</a> </li>
     </ul>
   </div>
 </details>
