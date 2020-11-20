@@ -35,4 +35,4 @@
 | 20 | [21]() |  |  |  |  |
 
 ## 💻 트러블 슈팅
-- [TroubleShooting]()
+- [TroubleShooting](https://github.com/boostcamp-2020/Project17-B-Map/wiki/TroubleShooting)
