@@ -13,3 +13,4 @@ func scene(_ scene: UIScene,
         guard let _ = (scene as? UIWindowScene) else { return }
     }
 ```
+- 추후 개발을 진행하면서 필요할 경우 추가 한다.
