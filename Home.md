@@ -20,18 +20,18 @@
 - 아침 회의를 통해서 현재 상태를 서로 공유하고 보완할 방법을 찾습니다.
 
 ## 11월
-| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
-|-|-|-|-|-|-|-|
-|    | [16](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-16%5D%ED%9A%8C%EC%9D%98%EB%A1%9D) | [17](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-17%5D%ED%9A%8C%EC%9D%98%EB%A1%9D) | [18](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-18%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC---%ED%9A%8C%EC%9D%98%EB%A1%9D) | [19](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-19%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [20](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-20%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 21 |
-| 22 | [23](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-23%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [24](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-24%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [25](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-25%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [26](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-26%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [27](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-27%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 28 |
+| 일 | 월 | 화 | 수 | 목 | 금 | 토 | 회고 |
+|-|-|-|-|-|-|-|-|
+|    | [16](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-16%5D%ED%9A%8C%EC%9D%98%EB%A1%9D) | [17](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-17%5D%ED%9A%8C%EC%9D%98%EB%A1%9D) | [18](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-18%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC---%ED%9A%8C%EC%9D%98%EB%A1%9D) | [19](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-19%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [20](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-20%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 21 | [회고]() |
+| 22 | [23](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-23%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [24](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-24%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [25](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-25%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [26](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-26%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [27](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-27%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 28 |  [회고]() |
 | 29 | [30](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-30%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) |
 
 ## 12월
-| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
-|-|-|-|-|-|-|-|
-|   |   | [1](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-1%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [2](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-2%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [3](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-3%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [4](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-4%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 5 |
-| 6 | [7]() | [8]() | [9]() | [10]() | [11]() | 12 |
-| 13 | [14]() | [15]() | [16]() | [17]() | [18]() | 19 |
+| 일 | 월 | 화 | 수 | 목 | 금 | 토 | 회고 |
+|-|-|-|-|-|-|-|-|
+|   |   | [1](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-1%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [2](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-2%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [3](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-3%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [4](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-4%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 5 | [회고]() |
+| 6 | [7]() | [8]() | [9]() | [10]() | [11]() | 12 | [회고]() |
+| 13 | [14]() | [15]() | [16]() | [17]() | [18]() | 19 | [회고]() |
 | 20 | [21]() |  |  |  |  |
 
 ## 💻 트러블 슈팅
