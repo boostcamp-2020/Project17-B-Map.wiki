@@ -196,4 +196,4 @@ A child managed object context doesn’t have a reference to a persistent store 
 
 Because no write operations are performed when a child managed object context saves its changes, the thread on which the operation is performed isn’t blocked by a write operation. That is why the main managed object context of the application is the child managed object context of a managed object context that operates on a background thread.
 
-[iOS Interview Questions Part 5: Core Data 📗](https://medium.com/@chetan15aga/ios-interview-questions-part-5-core-data-dc97e29835f8)
+참고: [iOS Interview Questions Part 5: Core Data 📗](https://medium.com/@chetan15aga/ios-interview-questions-part-5-core-data-dc97e29835f8)
