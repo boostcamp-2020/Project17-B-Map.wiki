@@ -39,7 +39,7 @@
   <summary><b>Week 2</b></summary>
   <div markdown="1">
     <ul>
-      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-23%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day06</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-23%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AF%B8%ED%8C%85">day06</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-24%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day07</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-25%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day08</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B11-26%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day09</a> </li>
