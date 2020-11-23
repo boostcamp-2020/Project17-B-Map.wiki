@@ -9,6 +9,9 @@
 ## 📈기획서
 - [iOS](https://github.com/boostcamp-2020/Project17-B-Map/wiki/iOS-%EA%B8%B0%ED%9A%8D%EC%84%9C_v2)
 
+## 📄BackLog
+- [BackLog](https://docs.google.com/spreadsheets/d/1ZkXgW5sRHD00mtqfQk8zyCSt_5NLSRh2lVruYcoqnK0/edit#gid=2104316230)
+
 ## 📮 Rules
 - [Ground Rules](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Ground-Rule)
 - [Code Convention](https://github.com/boostcamp-2020/Project17-B-Map/wiki/Code-Convention)
