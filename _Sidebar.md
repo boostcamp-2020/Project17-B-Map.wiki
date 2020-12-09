@@ -67,7 +67,7 @@
     <ul>
       <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-7%5D%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day16</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-8%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day17</a> </li>
-      <li> <a href="">day18</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-9%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day18</a> </li>
       <li> <a href="">day19</a> </li>
       <li> <a href="">day20</a> </li>
     </ul>
