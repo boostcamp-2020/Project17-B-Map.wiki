@@ -33,9 +33,9 @@
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 | 회고 |
 |-|-|-|-|-|-|-|-|
 |   |   | [1](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-1%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [2](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-2%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [3](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-3%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [4](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-4%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 5 | [회고](https://github.com/boostcamp-2020/Project17-B-Map/wiki/12%EC%9B%944%EC%9D%BC-%EA%B7%B8%EB%A3%B9%ED%9A%8C%EA%B3%A0) |
-| 6 | [7](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-7%5D%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [8](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-8%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [9](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-9%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [10](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-10%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [11]() | 12 | [회고]() |
+| 6 | [7](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-7%5D%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [8](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-8%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [9](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-9%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [10](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-10%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [11](https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-11%5D-%ED%9A%8C%EC%9D%98) | 12 | [회고]() |
 | 13 | [14]() | [15]() | [16]() | [17]() | [18]() | 19 | [회고]() |
-| 20 | [21]() |  |  |  |  |
+
 
 ## 💻 트러블 슈팅
 - [TroubleShooting](https://github.com/boostcamp-2020/Project17-B-Map/wiki/TroubleShooting)
