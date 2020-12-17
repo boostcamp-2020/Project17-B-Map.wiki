@@ -80,9 +80,9 @@
     <ul>
       <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-14%5D-%ED%9A%8C%EC%9D%98">day21</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project17-B-Map/wiki/%5B12-15%5D-%EB%AF%B8%ED%8C%85">day22</a> </li>
-      <li> <a href="">day23</a> </li>
-      <li> <a href="">day24</a> </li>
-      <li> <a href="">day25</a> </li>
+      <li> day23 </li>
+      <li> day24 </li>
+      <li> day25 </li>
     </ul>
   </div>
 </details>
